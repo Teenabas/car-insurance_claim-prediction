@@ -1,0 +1,4 @@
+band,policies,claim_rate
+Unlikely to claim,6113,0.03795190577457876
+Possible claim,3932,0.07706002034587996
+Likely to claim,1674,0.12843488649940263

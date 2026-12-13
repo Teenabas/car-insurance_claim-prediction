@@ -1,0 +1,11 @@
+feature,importance
+policy_tenure,0.07216088
+age_of_car,0.062290173
+max_torque,0.051291827
+displacement,0.045517948
+gross_weight,0.043424103
+height,0.043157306
+max_power,0.040751435
+is_driver_seat_height_adjustable,0.033610906
+cylinder,0.030492963
+is_adjustable_steering,0.02635184
